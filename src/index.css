@@ -1,0 +1,177 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f1f5f9;
+}
+
+.navbar {
+  background-color: blueviolet;
+  padding: 20px;
+  color: white;
+}
+
+.nav-title {
+  font-size: 32px;       
+  font-weight: bold;   
+  margin: 0;
+  color: black;
+  margin-left: 500px;
+}
+
+.nav-links {
+  margin-top: 12px; 
+  margin-left:800px;
+      /* links a bit down */
+}
+
+.nav-links a {
+  color: white;
+  margin-right: 20px;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+
+.card {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+input {
+  display: block;
+  margin: 10px 0;
+  padding: 8px;
+  width: 100%;
+}
+
+button {
+  margin-right: 5px;
+  padding: 6px 10px;
+  background: #2563eb;
+  color: white;
+  border: none;
+} 
+
+ .row {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+.budget-container {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 10px;
+}
+
+.budget-title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 26px;
+}
+
+.budget-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+.input-card label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.input-card input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+}
+
+.budget-summary {
+  display: flex;
+  gap: 20px;
+}
+
+.expense-card {
+  flex: 1;
+  background: #f19393;
+}
+
+.balance-card {
+  flex: 1;
+  background: #dcfce7;
+}
+
+.budget-card h4 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.budget-card p {
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.expense-page {
+  color: #cbd5e1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 50%;
+}
+
+.expense-card {
+  width: 50%;
+  max-width: 20px;   
+  padding: 20px;
+  background: white;
+  border-radius: 14px;
+  text-align: center;
+}
+
+
+.expense-card h2 {
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.expense-card input {
+  width: 50%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 15px;
+}
+
+.expense-card input:focus {
+  outline: none;
+  border-color: #6d28d9;
+}
+
+.expense-card button {
+  width: 100%;
+  padding: 10px;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.expense-card button:hover {
+  opacity: 0.9;
+}
+
+
